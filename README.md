@@ -11,7 +11,7 @@ This project aims to monitor both static NTTA routes (Dallas North Tollway, PGBT
 - [ ] **Phase 3: Web Dashboard** - A responsive user interface (Streamlit/React) to display current prices.
 - [ ] **Phase 4: AI Prediction** - A PyTorch-based machine learning model to forecast short-term toll fluctuations based on time of day and traffic congestion.
 
-See [BUILD_PLAN.md](BUILD_PLAN.md) for the detailed phase-by-phase plan, including AI toll prediction, a cost-based route optimizer for the work-to-home commute, and an Arduino LCD display.
+See [BUILD_PLAN.md](BUILD_PLAN.md) for the detailed phase-by-phase plan, including a lakehouse pipeline on Azure Databricks and Azure Synapse, AI toll prediction, a cost-based route optimizer for the work-to-home commute, and an Arduino LCD display.
 
 ## 🛠️ Tech Stack (Current & Planned)
 * **Language:** Python
